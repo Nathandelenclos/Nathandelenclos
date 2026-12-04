@@ -1,67 +1,33 @@
-# 👋 Hello, I'm Nathan Delenclos!
+# Nathan Delenclos
 
-## 🚀 About Me
+Software engineer at [HoppR](https://github.com/HoppR-tech) in Lille, France. Epitech graduate.
 
-I'm a passionate **software developer & entrepreneur** currently in my 4th year at **Epitech**, specializing in software engineering and DevOps methodologies. I love working on innovative projects that blend technology with real-world impact.
+I build tools that help teams work with AI coding agents, and I self-host most of what I make. At HoppR I work on Grace, a platform that gives AI agents an organization's engineering standards, project by project. On my own time I ship small, tested tools and write about how my job changed once agents could write code.
 
-- 🏗 **Entrepreneur & Developer**: I apply my skills to real-world problems, always looking for the next challenge.
-- 🎯 **Project-Oriented**: My methodology is deeply influenced by my Epitech journey, emphasizing project-based learning and continuous iteration.
-- 🛠 **Full-Stack Expertise**: Proficient in TypeScript, React, AdonisJS, and Flutter, with experience in DevOps and cloud infrastructure.
+I care about domain-driven design, hexagonal architecture, BDD and tests written with the code.
 
----
+## Recent projects
 
-## 🌟 Notable Projects
+**[agent-stats](https://github.com/Nathandelenclos/agent-stats)** (Go). Shows which AI coding agents, models and projects account for your token usage and costs. It reads the local session logs of Claude Code, Codex and other agents, keeps its index on your machine, and outputs a terminal report, a browser dashboard or JSON. Released for macOS, Linux and Windows with signed build attestations, `.deb`/`.rpm`/`.apk` packages and a Homebrew formula.
 
-### 🐴 **FirstBreath** (Founder & Developer)
+```sh
+brew install nathandelenclos/tap/agent-stats
+```
 
-A pioneering AI-powered system for monitoring mares during foaling, alerting owners at the precise moment of birth.
+**[WisperPlatform](https://github.com/Nathandelenclos/WisperPlatform)** (TypeScript, Python). Self-hosted transcription. Upload a media file, watch whisper's output arrive live over SSE, fix it in the browser, export SRT, VTT or TXT. NestJS with a hexagonal architecture, Postgres job queue with `FOR UPDATE SKIP LOCKED`, and remote workers that only make outbound calls and never learn who owns the file.
 
-- 📡 Video stream analysis with AI integration (tech stack TBD)
-- 📊 Control Hub for camera management
-- 🌐 Web & mobile application for remote monitoring
+**[harmonie-montreuil-sur-mer](https://github.com/Nathandelenclos/harmonie-montreuil-sur-mer)** (Next.js). Website for the Harmonie de Montreuil-sur-Mer, a community wind band.
 
-### 🖥 **Whanos** (DevOps & Automation)
+**[FirstBreath](https://github.com/FirstBreath)** (Epitech final project). Camera monitoring for horse breeders. RTSP streams go through YOLOv11 inference on TensorRT, motion metrics trigger real-time alerts on a mobile app.
 
-An automated CI/CD deployment system leveraging **Docker, Kubernetes, and Jenkins** to streamline development workflows.
+## In progress
 
----
+**[dbvision](https://github.com/Nathandelenclos/dbvision)** (TypeScript). A self-hosted database explorer for Postgres, MySQL, SQLite and SQL Server. Browse schemas and data, run SQL, and let AI agents such as Claude or Codex query your databases through an MCP server with OAuth. Read-only by default, enforced by the database with `READ ONLY` transactions.
 
-## 🛠 Tech Stack
+## Stack
 
-### 🚀 Languages & Frameworks:
+TypeScript, React, Next.js, NestJS, Node.js, Go, Java/Spring, Python. Postgres, Redis, Drizzle, Prisma. Docker, Terraform, GitHub Actions, Dokploy on my homelab.
 
-- **Front-End**: React (TypeScript), Styled Components, Storybook
-- **Back-End**: AdonisJS, Node.js, MySQL, Firebase
-- **Mobile**: Flutter, Dart
-- **DevOps**: Docker, Kubernetes, CI/CD, Nginx
+## Elsewhere
 
-### 📡 Additional Tools & Services:
-
-- **WordPress & WooCommerce**: Custom plugins & API integrations
-- **GitHub Actions**: Automated workflows for deployment
-
----
-
-## 📊 GitHub Stats
-
-![Nathan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nathandelenclos&show_icons=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nathandelenclos&layout=compact&theme=transparent)
-
----
-
-## 🎯 My Methodology
-
-I follow a **Scrum + DevOps** approach:
-
-- 🔄 Weekly sprints with planning & retrospectives
-- ✅ CI/CD pipelines for staging & production
-- 📈 Focus on quality, scalability, and automation
-
----
-
-## 📫 Let's Connect!
-
-- 💼 **LinkedIn**: [linkedin.com/in/nathandelenclos](https://www.linkedin.com/in/nathan-delenclos/)
-- 📩 **Email**: [[nathan.delenclos@gmail.com](mailto:nathan.delenclos@gmail.com)]
-
-🚀 Always open to collaborations and new challenges!
+[ndelenclos@hoppr.tech](mailto:ndelenclos@hoppr.tech) · [LinkedIn](https://www.linkedin.com/in/nathan-delenclos/) · [X](https://x.com/DelenclosNathan)
